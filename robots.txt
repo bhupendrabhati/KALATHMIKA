@@ -1,0 +1,11 @@
+# Allow all crawlers
+User-agent: *
+Allow: /
+
+# Disallow admin panel from being indexed
+User-agent: *
+Disallow: /admin.html
+Disallow: /assets/js/admin.js
+
+# Sitemap location
+Sitemap: https://www.yourdomain.com/sitemap.xml

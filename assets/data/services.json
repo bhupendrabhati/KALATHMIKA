@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "title": "Architectural Design",
+    "description": "End-to-end conceptualization and blueprinting of residential and commercial structures, ensuring structural integrity and aesthetic brilliance.",
+    "icon": "architecture"
+  },
+  {
+    "id": 2,
+    "title": "Interior Design",
+    "description": "Curating bespoke interior environments that harmonize with the architectural shell, featuring custom furniture and premium material selection.",
+    "icon": "interior"
+  },
+  {
+    "id": 3,
+    "title": "Renovation Planning",
+    "description": "Breathing new life into existing structures while preserving their historical integrity and upgrading to modern sustainability standards.",
+    "icon": "renovation"
+  },
+  {
+    "id": 4,
+    "title": "Landscape Design",
+    "description": "Seamlessly blending indoor luxury with expansive, sustainable outdoor ecosystems and hardscaping.",
+    "icon": "landscape"
+  },
+  {
+    "id": 5,
+    "title": "3D Visualization",
+    "description": "Photorealistic rendering and virtual reality walkthroughs, allowing you to experience your space before a single brick is laid.",
+    "icon": "3d"
+  },
+  {
+    "id": 6,
+    "title": "Consultation",
+    "description": "Expert advisory on zoning laws, material selection, budget optimization, and overall project feasibility.",
+    "icon": "consultation"
+  }
+]

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KALATHMIKA</title>
+    <meta name="description" content="Award-winning architecture studio designing spaces that inspire, elevate, and endure.">
+    <meta property="og:title" content="KALATHMIKA ARCHITECTURAL STUDIO">
+    <meta property="og:image" content="assets/images/og-image.jpg">
+    <link rel="icon" href="assets/images/logo.png">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <canvas id="particle-canvas"></canvas>
+    
+    <nav class="glass-nav">
+        <div class="logo">
+            <img src="assets/images/logo.png" alt="KALATHMIKA logo" class="logo-img">
+            <span>KALATHMIKA ARCHITECTURAL STUDIO</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="hamburger">
+            <span></span><span></span><span></span>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content fade-in-up">
+            <h1 class="hero-title">Designing Spaces That <span class="gold-text">Inspire</span>, Elevate, and Endure.</h1>
+            <p class="hero-tagline">Premium Architectural Solutions for the Modern Era</p>
+            <div class="hero-buttons">
+                <a href="projects.html" class="btn btn-primary">View Projects</a>
+                <a href="contact.html" class="btn btn-outline">Contact Us</a>
+            </div>
+        </div>
+        <div class="hero-glass-panel tilt-card reveal">
+            <div class="stat-item">
+                <span class="counter" data-target="10">0</span>+
+                <p>Projects Completed</p>
+            </div>
+            <div class="stat-item">
+                <span class="counter" data-target="7">0</span>
+                <p>Years Experience</p>
+            </div>
+        </div>
+    </header>
+
+    <section class="section" id="featured-projects">
+        <h2 class="section-title">Featured Works</h2>
+        <div class="projects-grid" id="featured-projects-grid">
+            <!-- Populated by gallery.js -->
+        </div>
+    </section>
+
+    <a href="https://wa.me/1234567890?text=Hello,%20I%20am%20interested%20in%20your%20architectural%20services." class="whatsapp-float" target="_blank">
+        <svg viewBox="0 0 24 24" width="32" height="32" fill="white"><path d="M12.04 2C6.59 2 2.17 6.42 2.17 11.87c0 1.75.46 3.45 1.33 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.45 0 9.87-4.42 9.87-9.87S17.49 2 12.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31c-.82-1.33-1.26-2.87-1.26-4.44 0-4.54 3.7-8.24 8.24-8.24s8.24 3.7 8.24 8.24-3.69 8.26-8.23 8.26z"/></svg>
+    </a>
+
+    <footer>
+        © 2026 Bhupendra Bhati | Cloud & DevOps Engineer. Built with ❤️, ☁️, ☕ and AI.
+    </footer>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/gallery.js"></script>
+</body>
+</html>

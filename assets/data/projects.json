@@ -1,0 +1,38 @@
+[
+  {
+    "id": "1",
+    "name": "The Obsidian Villa",
+    "category": "Residential",
+    "location": "RC VYAS, Bhilwara, Rajasthan",
+    "year": 2025,
+    "image": "assets/images/001.jpeg",
+    "description": "A masterpiece of modern minimalism featuring floor-to-ceiling glass and sustainable materials."
+  },
+  {
+    "id": "2",
+    "name": "Aether Corporate Hub",
+    "category": "Commercial",
+    "location": "Shastrinagar, Bhilwara, Rajasthan",
+    "year": 2024,
+    "image": "assets/images/002.jpeg",
+    "description": "Redefining the modern workspace with biophilic design and smart glass technology."
+  },
+  {
+    "id": "3",
+    "name": "Sunset Villa Retreat",
+    "category": "Villa",
+    "location": "Near Lakeview, Udaipur, Rajasthan",
+    "year": 2025,
+    "image": "assets/images/004.jpeg",
+    "description": "A luxurious villa destination with spacious terraces, water views, and contemporary landscaping."
+  },
+  {
+    "id": "4",
+    "name": "Zen Interior Studio",
+    "category": "Interior",
+    "location": "Rajsamand, Rajasthan",
+    "year": 2024,
+    "image": "assets/images/005.jpeg",
+    "description": "An elegant interior design scheme with organic textures, refined lighting, and calm palette." 
+  }
+]

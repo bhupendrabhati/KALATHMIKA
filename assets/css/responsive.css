@@ -1,0 +1,39 @@
+@media (max-width: 768px) {
+    .hero-title { font-size: 2.5rem; }
+    .hero-glass-panel { 
+        position: relative; 
+        right: auto; 
+        bottom: auto; 
+        margin-top: 3rem; 
+        flex-direction: column; 
+        gap: 1.5rem; 
+    }
+    .nav-links {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 70%;
+        height: 100vh;
+        background: rgba(10, 10, 10, 0.95);
+        backdrop-filter: blur(20px);
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        transition: right 0.4s ease;
+    }
+    .nav-links.active { right: 0; }
+    .hamburger { display: block; cursor: pointer; z-index: 1001; }
+    .hamburger span {
+        display: block;
+        width: 25px;
+        height: 2px;
+        background: var(--gold);
+        margin: 5px 0;
+        transition: 0.3s;
+    }
+    .form-row { flex-direction: column; gap: 0; }
+}
+
+@media (min-width: 769px) {
+    .hamburger { display: none; }
+}

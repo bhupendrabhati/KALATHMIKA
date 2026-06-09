@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | KALATHMIKA</title>
+    <link rel="icon" href="assets/images/logo.png">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="glass-nav">
+        <div class="logo">
+            <img src="assets/images/logo.png" alt="KALATHMIKA logo" class="logo-img">
+            <span><a href="index.html">KALATHMIKA</a></span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html" class="active">Projects</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="hamburger"><span></span><span></span><span></span></div>
+    </nav>
+
+    <section class="section" style="padding-top: 8rem;">
+        <div class="container" style="max-width: 1400px; margin: 0 auto; padding: 0 5%;">
+            <h1 class="section-title reveal" style="text-align: center; margin-bottom: 3rem;">Curated Portfolio</h1>
+            
+            <!-- Filters & Search -->
+            <div class="glass-card reveal" style="padding: 1.5rem; margin-bottom: 3rem; display: flex; flex-wrap: wrap; gap: 1rem; justify-content: space-between; align-items: center;">
+                <div class="filter-buttons" style="display: flex; gap: 1rem; flex-wrap: wrap;">
+                    <button class="btn btn-outline filter-btn active" data-filter="all">All</button>
+                    <button class="btn btn-outline filter-btn" data-filter="Residential">Residential</button>
+                    <button class="btn btn-outline filter-btn" data-filter="Commercial">Commercial</button>
+                    <button class="btn btn-outline filter-btn" data-filter="Villa">Villas</button>
+                    <button class="btn btn-outline filter-btn" data-filter="Interior">Interior</button>
+                </div>
+                <input type="text" id="project-search" placeholder="Search projects..." style="background: transparent; border: 1px solid var(--glass-border); padding: 0.8rem 1.5rem; color: var(--text-primary); border-radius: 4px; outline: none; min-width: 250px;">
+            </div>
+
+            <!-- Projects Grid -->
+            <div class="projects-grid" id="projects-grid" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(350px, 1fr)); gap: 2rem;">
+                <!-- Populated by gallery.js -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.95); z-index: 2000; justify-content: center; align-items: center;">
+        <span id="lightbox-close" style="position: absolute; top: 2rem; right: 2rem; color: white; font-size: 2rem; cursor: pointer;">&times;</span>
+        <img id="lightbox-img" src="" alt="Project Preview" style="max-width: 90%; max-height: 90%; object-fit: contain; border-radius: 8px;">
+        <div id="lightbox-info" class="glass-card" style="position: absolute; bottom: 2rem; left: 50%; transform: translateX(-50%); padding: 1.5rem 3rem; text-align: center; min-width: 300px;">
+            <h3 id="lightbox-title" style="font-family: var(--font-heading); color: var(--gold);"></h3>
+            <p id="lightbox-location" style="color: var(--text-secondary); font-size: 0.9rem;"></p>
+            <a id="lightbox-link" href="#" class="btn btn-primary" style="margin-top: 1rem; display: inline-block;">View Details</a>
+        </div>
+    </div>
+
+    <footer>
+        © 2026 Bhupendra Bhati | Cloud & DevOps Engineer. Built with ❤️, ☁️, ☕ and AI.
+    </footer>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/gallery.js"></script>
+</body>
+</html>

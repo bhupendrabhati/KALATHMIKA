@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "client_name": "CLIENT01",
+    "client_role": "ROLE01",
+    "rating": 5,
+    "review": "KALATHMIKA transformed our corporate headquarters into a masterpiece. Their attention to sustainable luxury and light optimization is unmatched in the industry.",
+    "photo_url": "assets/images/client1.webp"
+  },
+  {
+    "id": 2,
+    "client_name": "CLIENT02",
+    "client_role": "ROLE02",
+    "rating": 5,
+    "review": "The Obsidian Villa exceeded every expectation. The team's ability to translate abstract concepts into tangible, breathtaking reality is truly world-class.",
+    "photo_url": "assets/images/client2.webp"
+  },
+  {
+    "id": 3,
+    "client_name": "CLIENT03",
+    "client_role": "ROLE03",
+    "rating": 5,
+    "review": "Professional, visionary, and meticulous. The renovation of our flagship property increased our occupancy rates by 40% due to the stunning new design.",
+    "photo_url": "assets/images/client3.webp"
+  }
+]
